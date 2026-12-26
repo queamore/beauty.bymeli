@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e9e6">
+<title>Beauty by Meli – Entdecke deine Schönheit</title>
+<style>
+:root{--ink:#513b35;--muted:#8b716b;--rose:#bd7d7a;--rose-dark:#a75f64;--blush:#f5dcd8;--cream:#fffaf6;--gold:#c7a16b;--line:#ead9d0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button{font:inherit;cursor:pointer}
+.hero{min-height: min(820px,100svh);display:grid;place-items:center;text-align:center;padding:34px 20px;position:relative;isolation:isolate;background:linear-gradient(90deg,rgba(255,248,244,.12),rgba(255,248,244,.08)),url('assets/startbild-clean.png') center/cover no-repeat}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,249,246,.05),rgba(255,249,246,.26));z-index:-1}
+.hero-copy{width:min(720px,100%);margin-top:-15px}.monogram{width:48px;height:48px;margin:0 auto 15px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:#9b7854;font-family:Georgia,serif;font-size:25px;background:#fff9f3c9}.brand-title{font:clamp(2.6rem,7vw,5.3rem)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.045em;color:#60483d;margin:0}.brand-sub{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:#8c6b5b;margin:18px 0 24px}.tagline{font:italic clamp(1.35rem,3vw,2rem) Georgia,serif;color:#a86f6b;margin:0 0 34px}.enter{border:1px solid #fff;background:linear-gradient(135deg,#c98989,#a85f68);color:white;border-radius:999px;padding:18px 34px;min-width:min(360px,92vw);font-weight:700;letter-spacing:.08em;font-size:clamp(.85rem,2vw,1rem);box-shadow:0 0 0 5px #fff8f1b8,0 12px 30px #94605a3d;transition:.25s;animation:breathe 2.2s ease-in-out infinite}.enter:hover,.enter:focus-visible{transform:translateY(-3px) scale(1.025);box-shadow:0 0 0 7px #fff9f2,0 15px 34px #94605a66;outline:2px solid var(--gold);outline-offset:5px}.enter:active{transform:scale(.98)}.tap-hint{margin:20px 0 0;color:#866d62;font-size:.83rem;letter-spacing:.1em;text-transform:uppercase}.tap-hint span{display:inline-block;margin:0 7px;animation:tap 1s ease-in-out infinite alternate}@keyframes breathe{0%,100%{box-shadow:0 0 0 4px #fff8f1b8,0 10px 24px #94605a33}50%{box-shadow:0 0 0 8px #fff9f1,0 14px 32px #94605a66}}@keyframes tap{to{transform:translateY(5px)}}
+header{position:sticky;top:0;z-index:5;background:#fffaf5ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:15px;padding:15px max(5%,calc((100% - 1180px)/2))}.wordmark{font:1.55rem Georgia,serif;color:#76564b;text-decoration:none;white-space:nowrap}.nav{display:flex;gap:25px;align-items:center}.nav a{font-size:.88rem;color:#765e55;text-decoration:none}.nav a:hover{color:var(--rose-dark)}.actions{display:flex;gap:8px}.pill{border:1px solid var(--line);border-radius:999px;background:#fff;color:#795d55;padding:9px 13px;font-size:.82rem}.pill:hover{background:#f8e9e6}
+main{max-width:1160px;margin:auto;padding:65px 22px}.section-head{text-align:center;margin-bottom:34px}.kicker{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:#a47b70}.section-head h2{font:clamp(2rem,4vw,3rem) Georgia,serif;font-weight:400;margin:12px 0;color:#634a41}.section-head p{color:var(--muted);line-height:1.7;max-width:580px;margin:auto}.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.product{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}.product:hover{transform:translateY(-5px);box-shadow:0 18px 38px #684a3d14}.product img{width:100%;height:280px;object-fit:cover;background:#f7e7e4}.product-body{padding:21px;display:flex;flex-direction:column;flex:1}.product-type{font-size:.68rem;text-transform:uppercase;letter-spacing:.16em;color:#b28a7d}.product h3{font:1.35rem Georgia,serif;font-weight:400;margin:9px 0;color:#634a41}.product p{font-size:.9rem;line-height:1.65;color:#8b756d;margin:0 0 20px}.price{font:1.35rem Georgia,serif;color:#8e5e5c;margin-top:auto;padding-bottom:15px}.add{border:1px solid #b77c7c;background:#fff;color:#986267;padding:12px 15px;border-radius:3px;letter-spacing:.04em;transition:.2s}.add:hover{background:#b77c7c;color:white}.note{text-align:center;color:#9b8279;font-size:.78rem;margin:20px auto 0}
+.brand-note{margin:70px 0 5px;padding:35px 20px;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.brand-note p{font:italic 1.55rem Georgia,serif;color:#a87570;margin:0 0 10px}.brand-note small{color:#907970;letter-spacing:.12em;text-transform:uppercase;font-size:.68rem}.footer{text-align:center;color:#9b8279;padding:30px 15px 45px;font-size:.8rem}
+.overlay{position:fixed;inset:0;background:#3d292766;z-index:10;display:none;align-items:center;justify-content:center;padding:18px}.overlay.show{display:flex}.panel{background:#fffaf6;border:1px solid var(--gold);border-radius:12px;padding:25px;width:min(560px,100%);max-height:85vh;overflow:auto;box-shadow:0 20px 70px #3d292733}.panel-head{display:flex;justify-content:space-between;align-items:center}.panel h2{font:1.8rem Georgia,serif;font-weight:400;margin:0 0 16px}.close{border:0;background:transparent;font-size:1.7rem;color:#76564b}.cart-line{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}.qty{display:flex;gap:9px;align-items:center}.qty button{border:1px solid var(--line);background:#fff;border-radius:50%;width:29px;height:29px;color:#76564b}.total{display:flex;justify-content:space-between;font:1.25rem Georgia,serif;padding:18px 0}.checkout{width:100%;padding:14px;border:0;border-radius:3px;background:#a9676b;color:white;letter-spacing:.04em}.notice{font-size:.82rem;color:#927a71;line-height:1.55;margin-top:12px}.empty{color:#927a71}
+@media(max-width:760px){.hero{min-height:86svh;background-position:center}.hero-copy{background:#fffaf5b8;backdrop-filter:blur(2px);padding:26px 15px;border-radius:10px}.brand-sub{letter-spacing:.16em}.nav{gap:12px;flex-wrap:wrap}.nav a{font-size:.8rem}header{flex-wrap:wrap;padding:12px 16px}.wordmark{font-size:1.3rem}.products{grid-template-columns:1fr;max-width:440px;margin:auto}.product img{height:310px}main{padding:48px 18px}.actions{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+
+.video-intro{position:fixed;inset:0;z-index:1000;background:#201916;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:opacity .7s ease,visibility .7s ease}
+.video-intro.done{opacity:0;visibility:hidden;pointer-events:none}
+.video-intro video{width:100%;height:100%;object-fit:cover}
+.video-intro:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,17,14,.18),transparent 40%,rgba(28,17,14,.62));pointer-events:none}
+.intro-controls{position:absolute;z-index:2;bottom:clamp(18px,4vh,36px);left:20px;right:20px;text-align:center;color:#fffaf6;text-shadow:0 2px 12px #291712}
+.intro-brand{font:clamp(2rem,5vw,3.8rem) Georgia,serif;letter-spacing:.02em}
+.intro-controls p{margin:8px 0 18px;font:italic 1.1rem Georgia,serif}
+.intro-sound{display:block;position:absolute;z-index:8;left:50%;top:50%;transform:translate(-50%,-50%);border:3px solid #fff;background:linear-gradient(135deg,#fffaf4 0%,#f8d9d3 45%,#e9b9b2 100%);color:#754a45;border-radius:999px;padding:clamp(22px,3.8vw,36px) clamp(30px,6vw,64px);min-width:min(82vw,560px);min-height:clamp(88px,14vh,132px);font-weight:900;letter-spacing:.09em;font-size:clamp(1.15rem,3vw,2rem);line-height:1.2;text-align:center;text-shadow:0 1px 0 #fff;box-shadow:0 0 0 9px #fff9f1d9,0 0 42px 18px #f4c9bdcc,0 18px 48px #29171299;animation:mouthPulse 1.35s ease-in-out infinite;transition:transform .75s cubic-bezier(.2,.8,.2,1),opacity .75s,box-shadow .3s}
+.intro-sound:before{content:"♫  ";font-size:1.2em}
+.intro-sound:after{content:"";position:absolute;inset:-15px;border:2px solid #fff9f1;border-radius:999px;animation:ringPulse 1.5s ease-out infinite;pointer-events:none}
+.intro-sound:hover{box-shadow:0 0 0 12px #fff9f1,0 0 54px 24px #f4c9bded,0 20px 55px #291712aa}
+.intro-sound.activated{transform:translate(-50%,calc(-50% + 190px)) scale(.78);opacity:0;pointer-events:none}
+@keyframes ringPulse{0%{transform:scale(.96);opacity:.9}100%{transform:scale(1.12);opacity:0}}
+@keyframes mouthPulse{0%,100%{box-shadow:0 0 0 5px #fff8f1a8,0 8px 22px #49302755}50%{box-shadow:0 0 0 11px #fff8f1d9,0 10px 28px #49302788}}
+.intro-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.intro-actions button{border-radius:999px;padding:12px 22px;cursor:pointer;font:600 .85rem Arial,sans-serif;letter-spacing:.04em}
+.intro-controls .intro-sound{display:block}
+.intro-skip{border:1px solid #e8cda8;background:#a86f6b;color:white}
+.intro-progress{height:3px;max-width:320px;margin:20px auto 0;background:#ffffff55;border-radius:4px;overflow:hidden}
+.intro-progress span{display:block;width:0;height:100%;background:#f5d6ad}
+@media(max-width:600px){.video-intro video{object-fit:cover}.intro-controls{bottom:28px}.intro-sound{left:50%;top:50%;min-width:86vw;min-height:100px;padding:22px 18px;font-size:clamp(1.05rem,5vw,1.45rem);letter-spacing:.06em}.intro-sound.activated{transform:translate(-50%,calc(-50% + 155px)) scale(.78)}}
+
+</style>
+</head>
+<body>
+
+<div class="video-intro" id="videoIntro" aria-label="Willkommen bei Beauty by Meli">
+  <video id="introVideo" autoplay muted playsinline preload="auto">
+    <source src="assets/beauty-intro.mp4" type="video/mp4">
+  </video>
+  <button type="button" class="intro-sound" id="introSound">HIER KLICKEN<br>VIDEO &amp; MUSIK MIT TON STARTEN</button>
+  <div class="intro-controls">
+    <div class="intro-brand">Beauty by Meli</div>
+    <p>Schön, dass du da bist.</p>
+    <div class="intro-actions">
+      <button type="button" class="intro-skip" id="introSkip">Zum Shop</button>
+    </div>
+    <div class="intro-progress"><span id="introProgress"></span></div>
+  </div>
+</div>
+
+<section class="hero" id="start" aria-label="Willkommen bei Beauty by Meli">
+  <div class="hero-copy">
+    <div class="monogram" aria-hidden="true">♡</div>
+    <h1 class="brand-title">Beauty by Meli</h1>
+    <div class="brand-sub">Beauty · Make-up · Skincare · Fragrance</div>
+    <p class="tagline">Entdecke deine Schönheit</p>
+    <button class="enter" id="enterShop">SHOP BETRETEN</button>
+    <p class="tap-hint"><span>↓</span> Tippe hier, um den Shop mit Musik zu betreten <span>↓</span></p>
+  </div>
+</section>
+<header>
+  <a class="wordmark" href="#start">Beauty by Meli ♡</a>
+  <nav class="nav" aria-label="Hauptnavigation"><a href="#start">Start</a><a href="#shop">Shop</a><a href="#about">Über den Shop</a></nav>
+  <div class="actions"><button class="pill" id="musicToggle" aria-pressed="false">♫ Musik starten</button><button class="pill" id="openCart">Warenkorb (<span id="cartCount">0</span>)</button></div>
+</header>
+<main id="shop">
+  <section class="section-head"><div class="kicker">Deine kleinen Luxusmomente</div><h2>Beauty-Favoriten</h2><p>Entdecke drei ausgewählte Lieblingsstücke für deinen Alltag – schlicht, feminin und mit einem Hauch Glamour.</p></section>
+  <section class="products" aria-label="Produkte">
+    <article class="product"><img src="assets/lippenstift.png" alt="Roséfarbener Lippenstift in goldener Hülse"><div class="product-body"><div class="product-type">Make-up</div><h3>Luxury Lippenstift</h3><p>Ein eleganter Roséton mit glänzendem Finish – für einen Hauch Farbe im Alltag.</p><div class="price">9,99 €</div><button class="add" data-id="lipstick">In den Warenkorb</button></div></article>
+    <article class="product"><img src="assets/parfum.png" alt="Rosafarbenes Parfümflakon"><div class="product-body"><div class="product-type">Duft</div><h3>Eau de Parfum</h3><p>Ein blumig-eleganter Duft für besondere Momente und jeden Tag.</p><div class="price">19,99 €</div><button class="add" data-id="perfume">In den Warenkorb</button></div></article>
+    <article class="product"><img src="assets/gesichtscreme.png" alt="Rosafarbener Tiegel Gesichtscreme"><div class="product-body"><div class="product-type">Skincare</div><h3>Luxus Gesichtscreme</h3><p>Eine verwöhnende Pflege für deine tägliche Beauty-Routine.</p><div class="price">9,99 €</div><button class="add" data-id="cream">In den Warenkorb</button></div></article>
+  </section>
+  <p class="note">Alle drei Artikel sind zunächst Beispielprodukte. Preise: 9,99 € oder 19,99 €.</p>
+  <section class="brand-note" id="about"><p>„Schönheit beginnt mit deinem Wohlgefühl.“</p><small>Beauty by Meli</small></section>
+</main>
+<footer class="footer">Beauty by Meli · Mit Liebe für deine Beauty-Momente ♡</footer>
+<audio id="shopMusic" src="assets/glamour-musik.mp3" loop preload="none"></audio>
+<div class="overlay" id="cartOverlay"><div class="panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="panel-head"><h2 id="cartTitle">Dein Warenkorb</h2><button class="close" id="closeCart" aria-label="Schließen">×</button></div><div id="cartItems"></div><div class="total"><span>Gesamt</span><span id="cartTotal">0,00 €</span></div><button class="checkout" id="checkout">Bestellung vorbereiten</button><p class="notice">Dies ist zunächst eine Shop-Demo. Es werden noch keine Zahlungen verarbeitet und keine Bestellung übermittelt.</p></div></div>
+<script>
+
+const intro=document.getElementById('videoIntro');
+const introVideo=document.getElementById('introVideo');
+const introSound=document.getElementById('introSound');
+const introSkip=document.getElementById('introSkip');
+const introProgress=document.getElementById('introProgress');
+function closeIntro(){if(!intro||intro.classList.contains('done'))return;intro.classList.add('done');introVideo.pause();setTimeout(()=>intro.remove(),800);}
+introVideo.addEventListener('timeupdate',()=>{if(introVideo.duration)introProgress.style.width=(introVideo.currentTime/introVideo.duration*100)+'%';});
+introVideo.addEventListener('ended',closeIntro);
+introSkip.addEventListener('click',async()=>{try{await music.play();updateMusicButton(true);}catch(e){}closeIntro();});
+introSound.addEventListener('click',async()=>{
+  // One user click unlocks both audio tracks together.
+  introVideo.muted=false;
+  const videoResult=introVideo.play();
+  const musicResult=music.play();
+  const results=await Promise.allSettled([videoResult,musicResult]);
+  if(results[0].status==='fulfilled'){
+    updateMusicButton(results[1].status==='fulfilled');
+    introSound.textContent='VIEL FREUDE ♡';
+    introSound.classList.add('activated');
+    setTimeout(()=>introSound.remove(),750);
+  }else{
+    introVideo.muted=true;
+    introSound.innerHTML='NOCHMAL KLICKEN<br>TON STARTEN';
+  }
+});
+introVideo.play().catch(()=>{introSound.innerHTML='HIER KLICKEN<br>VIDEO &amp; MUSIK STARTEN';});
+
+const products={lipstick:{name:'Luxury Lippenstift',price:9.99},perfume:{name:'Eau de Parfum',price:19.99},cream:{name:'Luxus Gesichtscreme',price:9.99}};
+const cart={};const euro=n=>n.toLocaleString('de-DE',{style:'currency',currency:'EUR'});
+const music=document.getElementById('shopMusic');
+const musicToggle=document.getElementById('musicToggle');
+music.volume=0.24;
+function updateMusicButton(playing){
+  musicToggle.textContent=playing?'♫ Musik pausieren':'♫ Musik starten';
+  musicToggle.setAttribute('aria-pressed',playing?'true':'false');
+}
+async function startBackgroundMusic(){
+  try{
+    await music.play();
+    updateMusicButton(true);
+    return true;
+  }catch(e){
+    updateMusicButton(false);
+    musicToggle.textContent='♫ Musik jetzt starten';
+    return false;
+  }
+}
+async function toggleMusic(){
+  if(music.paused){await startBackgroundMusic();}
+  else{music.pause();updateMusicButton(false);}
+}
+document.getElementById('enterShop').addEventListener('click',async()=>{
+  await startBackgroundMusic();
+  document.getElementById('shop').scrollIntoView({behavior:'smooth'});
+});
+musicToggle.addEventListener('click',toggleMusic);
+music.addEventListener('play',()=>updateMusicButton(true));
+music.addEventListener('pause',()=>updateMusicButton(false));
+function renderCart(){const entries=Object.entries(cart).filter(([,q])=>q>0);document.getElementById('cartCount').textContent=entries.reduce((s,[,q])=>s+q,0);const host=document.getElementById('cartItems');host.innerHTML='';if(!entries.length)host.innerHTML='<p class="empty">Dein Warenkorb ist noch leer.</p>';let total=0;for(const [id,q] of entries){const p=products[id];total+=p.price*q;const row=document.createElement('div');row.className='cart-line';row.innerHTML=`<div><strong>${p.name}</strong><br><small>${euro(p.price)} pro Stück</small></div><div class="qty"><button data-id="${id}" data-delta="-1" aria-label="Ein Stück entfernen">−</button><span>${q}</span><button data-id="${id}" data-delta="1" aria-label="Ein Stück hinzufügen">+</button></div>`;host.appendChild(row);}document.getElementById('cartTotal').textContent=euro(total);}
+document.querySelectorAll('.add').forEach(b=>b.addEventListener('click',()=>{cart[b.dataset.id]=(cart[b.dataset.id]||0)+1;renderCart();b.textContent='Hinzugefügt ✓';setTimeout(()=>b.textContent='In den Warenkorb',1100);}));
+document.getElementById('openCart').onclick=()=>{renderCart();document.getElementById('cartOverlay').classList.add('show');};document.getElementById('closeCart').onclick=()=>document.getElementById('cartOverlay').classList.remove('show');document.getElementById('cartOverlay').addEventListener('click',e=>{if(e.target.id==='cartOverlay')e.currentTarget.classList.remove('show');});document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('cartOverlay').classList.remove('show');});
+document.getElementById('cartItems').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(!b)return;const id=b.dataset.id;cart[id]=Math.max(0,(cart[id]||0)+Number(b.dataset.delta));renderCart();});
+document.getElementById('checkout').onclick=()=>{const entries=Object.entries(cart).filter(([,q])=>q>0);if(!entries.length){alert('Dein Warenkorb ist noch leer.');return;}const lines=entries.map(([id,q])=>`${products[id].name} x ${q} – ${euro(products[id].price*q)}`).join('\n');alert('Deine Auswahl:\n\n'+lines+'\n\nGesamt: '+euro(entries.reduce((s,[id,q])=>s+products[id].price*q,0))+'\n\nDer echte Bestell- und Bezahlvorgang muss noch eingerichtet werden.');};renderCart();
+</script>
+</body></html>
